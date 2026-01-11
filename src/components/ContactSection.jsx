@@ -8,7 +8,10 @@ const ContactSection = () => {
   const [hovering, setHovering] = useState(false);
 
   return (
-    <div className="relative w-full h-screen flex items-center justify-center bg-black text-white">
+    <div
+      id="contacts"
+      className="relative w-full h-screen flex items-center justify-center bg-black text-white"
+    >
       {/* Orb Background */}
       <div className="absolute inset-0 z-0">
         <Orb
@@ -40,7 +43,7 @@ const ContactSection = () => {
             <FaLinkedin />
           </a>
           <a
-            href="https://instagram.com"
+            href="https://www.instagram.com/gpta_saurabh/"
             target="_blank"
             rel="noreferrer"
             className="hover:text-pink-400 transition"
@@ -48,7 +51,7 @@ const ContactSection = () => {
             <FaInstagram />
           </a>
           <a
-            href="mailto:your@email.com"
+            href="mailto:saurabhgpta2022@gmail.com"
             className="hover:text-yellow-400 transition"
           >
             <FaEnvelope />

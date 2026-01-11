@@ -6,7 +6,12 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import "swiper/css/effect-coverflow";
-import { Navigation, Pagination, EffectCoverflow, Autoplay } from "swiper/modules";
+import {
+  Navigation,
+  Pagination,
+  EffectCoverflow,
+  Autoplay,
+} from "swiper/modules";
 
 // Utility to join classNames
 function cn(...classes) {
@@ -175,7 +180,11 @@ const CarouselSkills = ({
                 stroke="currentColor"
                 strokeWidth={2}
               >
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M9 5l7 7-7 7"
+                />
               </svg>
             </div>
             <div className="swiper-button-prev after:hidden">
@@ -188,7 +197,11 @@ const CarouselSkills = ({
                 stroke="currentColor"
                 strokeWidth={2}
               >
-                <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M15 19l-7-7 7-7"
+                />
               </svg>
             </div>
           </div>
@@ -200,23 +213,104 @@ const CarouselSkills = ({
 
 const MySkillset = () => {
   const skills = [
-    { id: "1", name: "HTML", subtitle: "Markup Language", description: "Structure the web with semantic HTML.", image: "/images/html.png" },
-    { id: "2", name: "CSS", subtitle: "Style Sheets", description: "Design beautiful, responsive layouts.", image: "/images/css.png" },
-    { id: "3", name: "JavaScript", subtitle: "Programming Language", description: "Add interactivity and dynamic features.", image: "/images/javascript.png" },
-    { id: "4", name: "ReactJS", subtitle: "Frontend Library", description: "Build dynamic and interactive UIs.", image: "/images/react.png" },
-    { id: "5", name: "Redux", subtitle: "State Management", description: "Manage global app state with ease.", image: "/images/redux.png" },
-    { id: "6", name: "Tailwind CSS", subtitle: "Utility-First CSS", description: "Build responsive designs faster.", image: "/images/tailwind.png" },
-    { id: "7", name: "Node.js", subtitle: "Backend Runtime", description: "Scalable backend applications.", image: "/images/node.png" },
-    { id: "8", name: "Express", subtitle: "Backend Framework", description: "Simplify server-side development.", image: "/images/express.png" },
-    { id: "9", name: "MongoDB", subtitle: "NoSQL Database", description: "Store and manage JSON-like data.", image: "/images/mongodb.png" },
-    { id: "10", name: "Postman", subtitle: "API Testing", description: "Test and debug REST APIs.", image: "/images/postman.png" },
-    { id: "11", name: "C++", subtitle: "Programming Language", description: "High-performance applications.", image: "/images/cpp.png" },
-    { id: "12", name: "C", subtitle: "Programming Language", description: "Low-level programming fundamentals.", image: "/images/c.png" },
-    { id: "13", name: "Docker", subtitle: "Containerization", description: "Deploy apps in isolated containers.", image: "/images/docker.png" },
+    {
+      id: "1",
+      name: "HTML",
+      subtitle: "Markup Language",
+      description: "Structure the web with semantic HTML.",
+      image: "/images/html.png",
+    },
+    {
+      id: "2",
+      name: "CSS",
+      subtitle: "Style Sheets",
+      description: "Design beautiful, responsive layouts.",
+      image: "/images/css.png",
+    },
+    {
+      id: "3",
+      name: "JavaScript",
+      subtitle: "Programming Language",
+      description: "Add interactivity and dynamic features.",
+      image: "/images/javascript.png",
+    },
+    {
+      id: "4",
+      name: "ReactJS",
+      subtitle: "Frontend Library",
+      description: "Build dynamic and interactive UIs.",
+      image: "/images/react.png",
+    },
+    {
+      id: "5",
+      name: "Redux",
+      subtitle: "State Management",
+      description: "Manage global app state with ease.",
+      image: "/images/redux.png",
+    },
+    {
+      id: "6",
+      name: "Tailwind CSS",
+      subtitle: "Utility-First CSS",
+      description: "Build responsive designs faster.",
+      image: "/images/tailwind.png",
+    },
+    {
+      id: "7",
+      name: "Node.js",
+      subtitle: "Backend Runtime",
+      description: "Scalable backend applications.",
+      image: "/images/node.png",
+    },
+    {
+      id: "8",
+      name: "Express",
+      subtitle: "Backend Framework",
+      description: "Simplify server-side development.",
+      image: "/images/express.png",
+    },
+    {
+      id: "9",
+      name: "MongoDB",
+      subtitle: "NoSQL Database",
+      description: "Store and manage JSON-like data.",
+      image: "/images/mongodb.png",
+    },
+    {
+      id: "10",
+      name: "Postman",
+      subtitle: "API Testing",
+      description: "Test and debug REST APIs.",
+      image: "/images/postman.png",
+    },
+    {
+      id: "11",
+      name: "C++",
+      subtitle: "Programming Language",
+      description: "High-performance applications.",
+      image: "/images/cpp.png",
+    },
+    {
+      id: "12",
+      name: "C",
+      subtitle: "Programming Language",
+      description: "Low-level programming fundamentals.",
+      image: "/images/c.png",
+    },
+    {
+      id: "13",
+      name: "Docker",
+      subtitle: "Containerization",
+      description: "Deploy apps in isolated containers.",
+      image: "/images/docker.png",
+    },
   ];
 
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-gray-900 to-black text-white overflow-hidden">
+    <section
+      id="experience"
+      className="relative min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-gray-900 to-black text-white overflow-hidden"
+    >
       {/* Background Blobs */}
       <div className="bg-blur bg-orange"></div>
       <div className="bg-blur bg-blue"></div>
@@ -244,4 +338,3 @@ const MySkillset = () => {
 };
 
 export { MySkillset };
-

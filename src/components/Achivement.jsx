@@ -162,10 +162,10 @@ const CarouselAchievements = ({
 
 const MyAchievements = () => {
   const achievements = [
-    { id: 1, title: "All India Rank 3", description: "Achieved AIR 3 in a national competition.", image: "/images2/air3.jpg" },
-    { id: 2, title: "Gold Medalist", description: "Won Gold in coding hackathon.", image: "/images2/goldmedal.jpg" },
-    { id: 3, title: "Silver Medalist", description: "Secured Silver in a design competition.", image: "/images2/silvermedal.jpg" },
-    { id: 4, title: "Startup App Launch", description: "Developed and launched a startup application.", image: "/images2/air211.jpg" },
+    { id: 1, title: "All India Rank 3", description: "Achieved AIR 3 in a JMI MCA all india entrance examination.", image: "/images2/air3.jpg" },
+    { id: 2, title: "Gold Medalist", description: "Secured Gold in district level mathematics olympiad.", image: "/images2/goldmedal.jpg" },
+    { id: 3, title: "Silver Medalist", description: "Secured Silver in state level mathematics olympiad.", image: "/images2/silvermedal.jpg" },
+    { id: 4, title: "AIR 211 in NIMCET", description: "Achieved AIR 211 in NIMCET entrance examination.", image: "/images2/air211.jpg" },
   ];
 
   return (

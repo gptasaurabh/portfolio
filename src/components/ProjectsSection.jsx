@@ -168,7 +168,7 @@ const ProjectsSection = () => {
   return (
     <section
       ref={sectionRef}
-      id="horizontal-section"
+      id="projects"
       className="relative py-20 bg-gradient-to-b from-black to-[#9a74cf50] overflow-hidden"
     >
       {/* section title */}

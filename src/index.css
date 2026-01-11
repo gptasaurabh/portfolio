@@ -1,9 +1,8 @@
 @import "tailwindcss";
 
-
-  html {
+html {
   scroll-behavior: smooth;
-  cursor: none ; /* Hide default cursor */
+  cursor: none; /* Hide default cursor */
 }
 
 body {
@@ -13,7 +12,7 @@ body {
   margin: 0;
   padding: 0;
   width: 100%;
-   /* Hide default cursor */
+  /* Hide default cursor */
   position: relative;
   background-color: black;
   color: white;
@@ -35,8 +34,8 @@ section {
   min-height: 100vh;
   overflow: hidden;
   cursor: none;
+  scroll-margin-top: 80px;
 }
-
 
 .panel {
   width: 100%;
@@ -46,7 +45,6 @@ section {
 .pin-spacer {
   height: 200vh;
 }
-
 
 /* Show default cursor on mobile */
 @media (max-width: 768px) {
@@ -84,11 +82,9 @@ section {
   }
 }
 
-*{
+* {
   cursor: none !important;
 }
-
-
 
 /* @layer base {
   * {
